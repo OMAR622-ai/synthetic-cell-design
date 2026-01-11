@@ -1,0 +1,22 @@
+# Synthetic Cell Design - Dependencies
+# Protocol 092: Minimal Self-Replicating Cell Design
+
+# Core metabolic modeling
+cobra>=0.26.0
+
+# Data manipulation
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Network analysis
+networkx>=3.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Numerical methods
+scipy>=1.9.0
+
+# Sequence handling (optional)
+biopython>=1.80
